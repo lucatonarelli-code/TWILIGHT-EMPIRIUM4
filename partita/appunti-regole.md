@@ -26,3 +26,9 @@
 | 8 Impero | Pesca 1 obiettivo segreto |
 
 Non puoi passare finché non hai usato le tue carte strategia.
+
+## Tecnologie
+- Per ricercare servono i **prerequisiti**: tanti pallini colorati quante tecnologie di quel colore già possiedi.
+- Le tecnologie senza prerequisiti sono quelle di livello 0 (es. Antimass Deflectors, Neural Motivator, Plasma Scoring, Sarween Tools).
+- I pianeti con **specialità tecnologica** (simbolo colorato) si possono esaurire per ignorare 1 prerequisito di quel colore.
+- I potenziamenti di unità posseduti NON contano come prerequisiti.

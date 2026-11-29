@@ -33,3 +33,8 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 
 ## Log
 - R1 Azione: Sol prende Centauri/Gral; Jol-Nar gioca Commercio.
+
+## Piano tecnologico (Sardakk parte senza tecnologie)
+1. R1 (secondaria Tecnologia): **Antimass Deflectors** (blu)
+2. R2: **Gravity Drive** (blu) + **Sarween Tools** (giallo) – idealmente prendendo la carta Tecnologia
+3. Poi: **Exotrireme II** (blu-blu-giallo) e **Carrier II** (blu-blu) → 2 potenziamenti unità = "Sviluppare Armamenti"
