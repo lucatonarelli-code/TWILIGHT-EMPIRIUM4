@@ -1,0 +1,28 @@
+# Appunti di regole (imparate durante la partita)
+
+## Gettoni comando (scheda comando: 3 tattica / 3 flotta / 2 strategia all'inizio)
+- **Tattica**: ogni azione tattica = metti 1 gettone tattica sul sistema che attivi. Senza gettoni tattica, niente azioni tattiche.
+- **Flotta**: non si spende. È il numero massimo di navi (esclusi i caccia) che puoi avere in UN sistema.
+- **Strategia**: servono per usare le abilità SECONDARIE delle carte strategia degli altri.
+  La primaria della tua carta è gratis.
+- Un sistema con un tuo gettone: non puoi riattivarlo e le tue navi lì dentro non possono uscire.
+- Fase status: rimuovi tutti i tuoi gettoni dal tabellone, guadagni 2 gettoni e li ridistribuisci.
+- Altri modi per guadagnarne: Autorità (primaria +3; primaria/secondaria 1 gettone ogni 3 influenza), Guerra (primaria: riprendi 1 gettone dal tabellone).
+
+## Pianeti
+- Un pianeta conquistato arriva **esaurito**: le sue risorse/influenza si possono usare solo dal round successivo
+  (o se qualcosa lo riprepara, es. secondaria di Diplomazia).
+
+## Carte strategia – secondarie (costo 1 gettone strategia salvo dove indicato)
+| Carta | Secondaria |
+|---|---|
+| 1 Autorità | 1 gettone ogni 3 influenza (NON costa gettone strategia) |
+| 2 Diplomazia | Riprepara 2 pianeti esauriti |
+| 3 Politica | Pesca 2 carte azione |
+| 4 Costruzione | Piazza 1 SDP o 1 molo (il gettone va nel sistema) |
+| 5 Commercio | Ricarica le merci |
+| 6 Guerra | Produci con il molo di casa |
+| 7 Tecnologia | 1 tecnologia pagando 4 risorse |
+| 8 Impero | Pesca 1 obiettivo segreto |
+
+Non puoi passare finché non hai usato le tue carte strategia.
