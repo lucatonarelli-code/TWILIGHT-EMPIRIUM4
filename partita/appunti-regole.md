@@ -32,3 +32,14 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - Le tecnologie senza prerequisiti sono quelle di livello 0 (es. Antimass Deflectors, Neural Motivator, Plasma Scoring, Sarween Tools).
 - I pianeti con **specialità tecnologica** (simbolo colorato) si possono esaurire per ignorare 1 prerequisito di quel colore.
 - I potenziamenti di unità posseduti NON contano come prerequisiti.
+
+## Azione tattica – le fasi in ordine
+1. **Attivazione**: metti 1 gettone tattica sul sistema scelto (non può già avere un tuo gettone).
+2. **Movimento**: muovi navi nel sistema attivo da sistemi entro il loro movimento, che NON contengano un tuo gettone.
+   Le navi possono passare attraverso sistemi con tuoi gettoni, non attraverso navi nemiche; asteroidi/supernova bloccano.
+   Portanti e altri trasporti portano fanteria e caccia (capacità).
+3. **Cannone spaziale offensivo**: gli SDP nemici a portata sparano alle navi arrivate.
+4. **Combattimento spaziale**, se ci sono navi nemiche.
+5. **Invasione**: bombardamento, poi sbarco della fanteria sui pianeti; combattimento di terra se ci sono difensori.
+   Prendi il controllo del pianeta (arriva ESAURITO). Con Prophecy of Kings si **esplora** il pianeta.
+6. **Produzione**: se nel sistema hai un molo spaziale, puoi costruire.

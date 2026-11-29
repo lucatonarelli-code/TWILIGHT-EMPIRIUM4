@@ -38,3 +38,5 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 1. R1 (secondaria Tecnologia): **Antimass Deflectors** (blu)
 2. R2: **Gravity Drive** (blu) + **Sarween Tools** (giallo) – idealmente prendendo la carta Tecnologia
 3. Poi: **Exotrireme II** (blu-blu-giallo) e **Carrier II** (blu-blu) → 2 potenziamenti unità = "Sviluppare Armamenti"
+- R1: tutti rifiutano la secondaria di Commercio (anche Troio).
+- R1: Xxcha prende New Albion/Starpoint (lato sinistro, lontano da noi).
