@@ -13,13 +13,16 @@
 ## Mappa
 Stringa: `23 22 85A5 50 36 85A2 39 32 33 87A1 47 87A5 26 28 46 87A4 37 87A2 14 49 42 1 34 83A2 85A5 83A0 19 12 44 20 13 38 83A2 85A2 83A0 27`
 
-Iperspazio (hyperlane) a Sud-Est e Nord-Ovest. Sistemi vicini a Sardakk:
-- Abyz/Fria (38) – 3/0 + 2/0, adiacente
-- Vefut II (20) – 2/2, adiacente (verso Jol-Nar)
-- Vuoto (46) – anello 2, adiacente
-- Arnor/Lor (36) – 2/1 + 1/2, adiacente a Mecatol (2 salti da casa)
-- Tequ'ran/Torkan (28) – 2/0 + 0/3, anello 2
-- Vuoto (50) – anello 1, adiacente a Mecatol
+Vista BGA: Jord (Sol) in alto, Sardakk in basso, Xxcha a sinistra in alto, Jol-Nar a destra in basso.
+Iperspazio (hyperlane) a destra in alto e a sinistra in basso.
+
+Adiacenze di Sardakk (casa):
+- Abyz/Fria (3/0 + 2/0) – in alto a sinistra
+- Vefut II (2/2) – in alto a destra; contesa con Jol-Nar (Jol-Nar arriva tramite campo di asteroidi, ha Antimass)
+- Vuoto – sopra
+
+A 2 salti: Arnor/Lor (2/1 + 1/2, adiacente a Mecatol), Tequ'ran/Torkan (2/0 + 0/3, molta influenza)
+Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecatol, Saudor, Tar'Mann
 
 ## Obiettivi pubblici
 - Intimidire il Consiglio (navi in 2 sistemi adiacenti a Mecatol Rex)
