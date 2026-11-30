@@ -40,3 +40,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 3. Poi: **Exotrireme II** (blu-blu-giallo) e **Carrier II** (blu-blu) → 2 potenziamenti unità = "Sviluppare Armamenti"
 - R1: tutti rifiutano la secondaria di Commercio (anche Troio).
 - R1: Xxcha prende New Albion/Starpoint (lato sinistro, lontano da noi).
+- R1: Troio prende Abyz/Fria (azione 1).
+- R1: Sol prende Corneeq/Resculon (si avvicina a Mecatol dall'alto).
+- R1: Jol-Nar sposta tutta la flotta (corazzata, 2 portanti, caccia) su Wellon e lo prende.
+- R1: Xxcha gioca Costruzione: molo su Starpoint, SDP su New Albion. Tecnologia ancora da giocare.
