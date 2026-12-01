@@ -44,3 +44,6 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - R1: Sol prende Corneeq/Resculon (si avvicina a Mecatol dall'alto).
 - R1: Jol-Nar sposta tutta la flotta (corazzata, 2 portanti, caccia) su Wellon e lo prende.
 - R1: Xxcha gioca Costruzione: molo su Starpoint, SDP su New Albion. Tecnologia ancora da giocare.
+- R1: Troio rifiuta Costruzione (secondaria). Jol-Nar e Sol la usano (moli su Wellon e Resculon).
+- R1: Troio prende Vefut II (azione 2): 1 fanteria sbarcata, 2 restano sulla portante. Casa senza fanteria.
+- R1: Sol gioca Diplomazia su Centauri/Gral (gettoni di tutti lì) e riprepara Centauri e Resculon.

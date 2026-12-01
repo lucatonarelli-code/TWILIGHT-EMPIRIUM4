@@ -43,3 +43,13 @@ Non puoi passare finché non hai usato le tue carte strategia.
 5. **Invasione**: bombardamento, poi sbarco della fanteria sui pianeti; combattimento di terra se ci sono difensori.
    Prendi il controllo del pianeta (arriva ESAURITO). Con Prophecy of Kings si **esplora** il pianeta.
 6. **Produzione**: se nel sistema hai un molo spaziale, puoi costruire.
+
+## Diplomazia
+- Primaria: chi la gioca sceglie un sistema con un suo pianeta (non Mecatol); ogni avversario ci mette un gettone
+  dai **rinforzi** (non dalla scheda comando, quindi non costa nulla) → nessuno può attivare quel sistema per questo round.
+- Secondaria: 1 gettone strategia → ripreparare fino a 2 pianeti esauriti.
+
+## Produzione
+- Capacità del molo spaziale = risorse del pianeta + 2 (Quinarra: 3 + 2 = 5 unità).
+- Fanteria e caccia: 2 unità per 1 risorsa, ma contano 2 unità nella capacità di produzione.
+- Per produrre a casa devi attivare il sistema di casa (gettone tattica): dopo, le navi lì non possono più uscire in questo round.
