@@ -53,3 +53,11 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - Capacità del molo spaziale = risorse del pianeta + 2 (Quinarra: 3 + 2 = 5 unità).
 - Fanteria e caccia: 2 unità per 1 risorsa, ma contano 2 unità nella capacità di produzione.
 - Per produrre a casa devi attivare il sistema di casa (gettone tattica): dopo, le navi lì non possono più uscire in questo round.
+
+## Speaker e Politica
+- Lo speaker sceglie per primo la carta strategia, poi si va in senso orario. Politica (primaria) cambia lo speaker.
+- La fase agenda inizia solo dopo che qualcuno ha preso Mecatol Rex (rimosso il segnalino Custodi).
+
+## Fazioni avversarie – abilità da ricordare
+- **Xxcha – Accordi di pace**: dopo aver risolto Diplomazia (primaria o secondaria) può prendere gratis un pianeta
+  SENZA unità adiacente a un suo pianeta. → Lascia sempre almeno 1 fanteria sui pianeti vicini allo Xxcha.

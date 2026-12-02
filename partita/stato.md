@@ -47,3 +47,11 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - R1: Troio rifiuta Costruzione (secondaria). Jol-Nar e Sol la usano (moli su Wellon e Resculon).
 - R1: Troio prende Vefut II (azione 2): 1 fanteria sbarcata, 2 restano sulla portante. Casa senza fanteria.
 - R1: Sol gioca Diplomazia su Centauri/Gral (gettoni di tutti lì) e riprepara Centauri e Resculon.
+- R1: Troio usa la secondaria di Diplomazia: riprepara Abyz e Fria (gettoni strategia 2→1).
+- R1: Xxcha usa la secondaria di Diplomazia + abilità "Accordi di pace": prende Meer gratis. Poi cruiser su Arinam/Meer (si avvicina al nostro lato).
+- R1: Jol-Nar gioca Politica: **Troio è il nuovo speaker** (sceglie per primo al R2). Troio rifiuta la secondaria.
+- R1: Troio gioca Impero: pesca obiettivo segreto DISTRUGGERE LA LORO NAVE MIGLIORE.
+
+## Obiettivi segreti (Troio)
+- Svelare l'Ammiraglia
+- Distruggere la loro nave migliore (distruggi un sole da guerra o un'ammiraglia di un altro giocatore)
