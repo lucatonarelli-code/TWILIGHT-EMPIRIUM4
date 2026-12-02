@@ -61,3 +61,14 @@ Non puoi passare finché non hai usato le tue carte strategia.
 ## Fazioni avversarie – abilità da ricordare
 - **Xxcha – Accordi di pace**: dopo aver risolto Diplomazia (primaria o secondaria) può prendere gratis un pianeta
   SENZA unità adiacente a un suo pianeta. → Lascia sempre almeno 1 fanteria sui pianeti vicini allo Xxcha.
+
+## Obiettivi e punti vittoria
+- Si vince a **10 PV** (punti vittoria).
+- **Obiettivi pubblici** (carte scoperte sul tavolo): ognuno può segnarli, una volta a testa.
+  Fase I = 1 PV, Fase II = 2 PV. Se ne scopre uno nuovo a ogni fase status.
+- **Obiettivi segreti**: solo tu li conosci, 1 PV ciascuno, massimo 3 in mano.
+- Quando si segna: nella **fase status** (max 1 pubblico + 1 segreto per round), oppure con la primaria di **Impero**.
+  Alcuni segreti si segnano subito in fase di azione (es. vincere un combattimento).
+- Per segnare un pubblico devi controllare **tutti i pianeti del tuo sistema di casa**.
+- **Intimidire il Consiglio** (Fase I, 1 PV): avere almeno 1 nave in 2 sistemi adiacenti a Mecatol Rex.
+  Per noi: Arnor/Lor, il vuoto in basso a destra di Mecatol, Saudor, Tar'Mann (le hyperlane non contano: non ci si ferma).
