@@ -72,3 +72,6 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - Per segnare un pubblico devi controllare **tutti i pianeti del tuo sistema di casa**.
 - **Intimidire il Consiglio** (Fase I, 1 PV): avere almeno 1 nave in 2 sistemi adiacenti a Mecatol Rex.
   Per noi: Arnor/Lor, il vuoto in basso a destra di Mecatol, Saudor, Tar'Mann (le hyperlane non contano: non ci si ferma).
+- **Xxcha – Campo di Annullamento** (tecnologia di fazione): quando un avversario attiva un sistema che contiene
+  navi Xxcha, lo Xxcha può esaurire la carta e **terminare subito il turno** di quel giocatore (il gettone resta speso).
+  → Evita di attivare sistemi con navi Xxcha finché la carta è pronta.

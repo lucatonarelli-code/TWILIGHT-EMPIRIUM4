@@ -55,3 +55,13 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 ## Obiettivi segreti (Troio)
 - Svelare l'Ammiraglia
 - Distruggere la loro nave migliore (distruggi un sole da guerra o un'ammiraglia di un altro giocatore)
+- R1: Sol gioca Autorità (+2 tattica, +2 strategia). Jol-Nar secondaria: +1 flotta pagando 3 merci.
+- R1: Xxcha gioca Tecnologia: **Campo di Annullamento** (tecnologia di fazione) + Sarween Tools.
+- R1: **Jol-Nar passa** la fase di azione.
+- R1: Troio secondaria Tecnologia → **Antimass Deflectors** (pagato Tren'lak + Abyz). Gettoni strategia 0.
+- R1: Troio gioca Guerra: riprende il gettone da Vefut II → 2 tattica, 3 flotta, 0 strategia.
+- Pianeti ancora pronti: Quinarra (3/1), Fria (2/0) → 5 risorse per la produzione.
+
+## Tecnologie
+- Troio (Sardakk): Antimass Deflectors
+- Xxcha: Campo di Annullamento, Sarween Tools (+ iniziali)
