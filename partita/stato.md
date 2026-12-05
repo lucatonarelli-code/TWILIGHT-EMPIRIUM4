@@ -68,3 +68,12 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - R1: Sol secondaria Guerra: produce a Jord 1 portante + 5 fanterie. Usa 2 volte "Sbarco orbitale" (+2 fanterie su Centauri, +2 su Resculon).
 - R1: **Xxcha passa.**
 - R1: Troio prende Tequ'ran/Torkan (azione 4): 1 fanteria per pianeta, portante B resta lì. **Incrociatore rimasto a casa.**
+- R1: Troio produce a casa 1 corazzata + 2 fanterie (Quinarra + Fria). Passa.
+
+## ROUND 2
+- Status R1: nessuno segna. Nuovo obiettivo pubblico: **DOMINARE IL MERCATO** (controllare 4 pianeti con lo stesso tratto).
+  → Troio ha 4 pianeti PERICOLOSI: Abyz, Fria, Vefut II, Tequ'ran → **già soddisfatto**.
+- Troio pesca carta azione: **VELOCITÀ DI ACCERCHIAMENTO** (+1 movimento a tutte le navi in un'azione tattica).
+- Gettoni: Troio 2/2/1, Xxcha 2/2/3, Jol-Nar 3/3/2, Sol 4/3/2.
+- Jol-Nar propone a Sol un patto di non belligeranza "vista l'avanzata dei N'orr".
+- Strategia R2: Troio TECNOLOGIA, Xxcha COSTRUZIONE, Sol AUTORITÀ, (in corso)
