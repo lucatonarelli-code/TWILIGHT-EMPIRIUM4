@@ -65,3 +65,6 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 ## Tecnologie
 - Troio (Sardakk): Antimass Deflectors
 - Xxcha: Campo di Annullamento, Sarween Tools (+ iniziali)
+- R1: Sol secondaria Guerra: produce a Jord 1 portante + 5 fanterie. Usa 2 volte "Sbarco orbitale" (+2 fanterie su Centauri, +2 su Resculon).
+- R1: **Xxcha passa.**
+- R1: Troio prende Tequ'ran/Torkan (azione 4): 1 fanteria per pianeta, portante B resta lì. **Incrociatore rimasto a casa.**

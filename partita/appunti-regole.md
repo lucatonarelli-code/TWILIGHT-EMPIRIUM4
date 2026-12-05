@@ -75,3 +75,4 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - **Xxcha – Campo di Annullamento** (tecnologia di fazione): quando un avversario attiva un sistema che contiene
   navi Xxcha, lo Xxcha può esaurire la carta e **terminare subito il turno** di quel giocatore (il gettone resta speso).
   → Evita di attivare sistemi con navi Xxcha finché la carta è pronta.
+- **Sol – Sbarco orbitale**: AZIONE: spende 1 gettone strategia e mette 2 fanterie su un suo pianeta. Sol accumula fanteria molto in fretta.
