@@ -76,3 +76,9 @@ Non puoi passare finché non hai usato le tue carte strategia.
   navi Xxcha, lo Xxcha può esaurire la carta e **terminare subito il turno** di quel giocatore (il gettone resta speso).
   → Evita di attivare sistemi con navi Xxcha finché la carta è pronta.
 - **Sol – Sbarco orbitale**: AZIONE: spende 1 gettone strategia e mette 2 fanterie su un suo pianeta. Sol accumula fanteria molto in fretta.
+
+## Fase status – gettoni comando
+- I gettoni sul tabellone tornano nei **rinforzi**, NON sulla scheda comando: quelli spesi in tattica sono "consumati".
+- Ogni giocatore guadagna **2 gettoni** e può ridistribuire liberamente tutti quelli sulla scheda.
+- Fonti extra di gettoni: Autorità (primaria +3, e 1 gettone ogni 3 influenza; la secondaria non costa gettoni strategia).
+- La riserva flotta si può ridurre, ma se in un sistema hai più navi (non caccia) dei gettoni flotta, devi rimuovere quelle in eccesso.
