@@ -82,3 +82,12 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - Ogni giocatore guadagna **2 gettoni** e può ridistribuire liberamente tutti quelli sulla scheda.
 - Fonti extra di gettoni: Autorità (primaria +3, e 1 gettone ogni 3 influenza; la secondaria non costa gettoni strategia).
 - La riserva flotta si può ridurre, ma se in un sistema hai più navi (non caccia) dei gettoni flotta, devi rimuovere quelle in eccesso.
+
+## Merci (commodities) e merci di scambio (trade goods)
+- Le **merci** (commodities) non valgono nulla per te: diventano **merci di scambio** (trade goods) solo quando le dai a un altro giocatore.
+- Le merci di scambio si spendono come 1 risorsa o 1 influenza ciascuna.
+- Si scambia solo con i **vicini** (unità o pianeti nello stesso sistema o in sistemi adiacenti). Scambio classico: ci si danno a vicenda le merci → entrambi ottengono merci di scambio.
+
+## Tecnologie utili
+- **Sarween Tools**: −1 al costo complessivo di ogni produzione.
+- **Gravity Drive**: dopo l'attivazione, 1 nave che si muove ha +1 movimento.

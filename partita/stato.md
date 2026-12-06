@@ -77,3 +77,9 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Gettoni: Troio 2/2/1, Xxcha 2/2/3, Jol-Nar 3/3/2, Sol 4/3/2.
 - Jol-Nar propone a Sol un patto di non belligeranza "vista l'avanzata dei N'orr".
 - Strategia R2: Troio TECNOLOGIA, Xxcha COSTRUZIONE, Sol AUTORITÀ, (in corso)
+- Strategia R2: Sol AUTORITÀ + POLITICA; Xxcha COSTRUZIONE + GUERRA; Jol-Nar COMMERCIO + DIPLOMAZIA; Troio TECNOLOGIA + IMPERO.
+- Sol gioca Politica: **Sol diventa speaker**.
+- Jol-Nar gioca Commercio: Troio riceve gratis 3 merci (commodities).
+- Xxcha prende Arinam.
+- Piano Troio R2: Tecnologia (Gravity Drive + Sarween) → Impero (Dominare il mercato) → secondaria Diplomazia (riprepara Abyz+Fria)
+  → produzione ammiraglia (8 − 1 Sarween = 7) → Arnor/Lor + X a fine round. Tenere Quinarra/Vefut/Torkan per Autorità (6 influenza).
