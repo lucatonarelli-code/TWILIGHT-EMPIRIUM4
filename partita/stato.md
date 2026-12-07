@@ -83,3 +83,15 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Xxcha prende Arinam.
 - Piano Troio R2: Tecnologia (Gravity Drive + Sarween) → Impero (Dominare il mercato) → secondaria Diplomazia (riprepara Abyz+Fria)
   → produzione ammiraglia (8 − 1 Sarween = 7) → Arnor/Lor + X a fine round. Tenere Quinarra/Vefut/Torkan per Autorità (6 influenza).
+- Troio gioca Tecnologia (da confermare cosa ha preso). Secondarie: Xxcha SDP II (usando Meer), Sol Cargo Avanzato II (usando Gral), Jol-Nar Metabolismo Accelerato.
+- **Sol prende MECATOL REX** (paga 6 influenza ai Custodi, +1 PV): carrier, cacciatorpediniere, 3 caccia, 3 fanterie. Fase agenda attiva da questo round.
+- Jol-Nar sposta portante + caccia su LODOR (adiacente a Tequ'ran/Torkan!).
+- Xxcha gioca Costruzione: SDP su Arinam e su Meer.
+
+## Punti vittoria
+| Giocatore | PV |
+|---|---|
+| Sol | 1 (Mecatol) |
+| Xxcha | 0 |
+| Jol-Nar | 0 |
+| Troio | 0 |

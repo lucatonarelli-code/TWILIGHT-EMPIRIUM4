@@ -91,3 +91,7 @@ Non puoi passare finché non hai usato le tue carte strategia.
 ## Tecnologie utili
 - **Sarween Tools**: −1 al costo complessivo di ogni produzione.
 - **Gravity Drive**: dopo l'attivazione, 1 nave che si muove ha +1 movimento.
+
+## Mecatol Rex
+- Il primo che la conquista paga 6 influenza per togliere il segnalino Custodi e prende 1 PV. Da quel momento ogni round ha la **fase agenda** (voto di leggi/direttive con l'influenza).
+- Con Impero, chi controlla Mecatol prende 1 PV (invece di pescare un segreto).
