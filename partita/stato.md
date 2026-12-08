@@ -55,6 +55,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 ## Obiettivi segreti (Troio)
 - Svelare l'Ammiraglia
 - Distruggere la loro nave migliore (distruggi un sole da guerra o un'ammiraglia di un altro giocatore)
+- **Minacciare i nemici** (avere navi in un sistema adiacente al sistema di casa di un altro giocatore) → campo asteroidi accanto a Jol-Nar
 - R1: Sol gioca Autorità (+2 tattica, +2 strategia). Jol-Nar secondaria: +1 flotta pagando 3 merci.
 - R1: Xxcha gioca Tecnologia: **Campo di Annullamento** (tecnologia di fazione) + Sarween Tools.
 - R1: **Jol-Nar passa** la fase di azione.
@@ -94,4 +95,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 | Sol | 1 (Mecatol) |
 | Xxcha | 0 |
 | Jol-Nar | 0 |
-| Troio | 0 |
+| Troio | 1 (Dominare il mercato) |
+- Troio gioca Impero: **segna Dominare il mercato (1 PV)**, pesca segreto MINACCIARE I NEMICI.
+- Sol produce su Corneeq/Resculon: 2 fanterie, incrociatore, cacciatorpediniere.
+- Jol-Nar gioca Diplomazia sul proprio sistema di casa (Nar/Jol).
