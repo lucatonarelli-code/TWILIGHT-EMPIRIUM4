@@ -95,3 +95,6 @@ Non puoi passare finché non hai usato le tue carte strategia.
 ## Mecatol Rex
 - Il primo che la conquista paga 6 influenza per togliere il segnalino Custodi e prende 1 PV. Da quel momento ogni round ha la **fase agenda** (voto di leggi/direttive con l'influenza).
 - Con Impero, chi controlla Mecatol prende 1 PV (invece di pescare un segreto).
+- **Transazioni**: durante il TUO turno puoi fare 1 transazione con ciascun vicino (o qualunque giocatore durante la fase agenda).
+  Si possono scambiare merci, merci di scambio, note promissorie, carte azione (non pianeti, unità o tecnologie).
+  Gli accordi verbali NON sono vincolanti.
