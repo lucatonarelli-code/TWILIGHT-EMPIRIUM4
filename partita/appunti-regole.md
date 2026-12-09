@@ -104,3 +104,12 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - Spara alle navi entrate nel sistema attivo, prima del combattimento spaziale (Cannone spaziale offensivo).
 - Antimass Deflectors: −1 ai tiri di cannone spaziale contro le tue navi.
 - Le hyperlane rendono adiacenti i sistemi che collegano.
+
+## Fase agenda (carte delibera)
+- Esiste solo dopo che qualcuno ha preso Mecatol Rex. Ogni round, dopo la fase status: si votano **2 delibere**.
+- **Leggi**: effetto permanente. **Direttive**: effetto una tantum.
+- Risultati: "A favore / Contro", oppure eleggere un giocatore, un pianeta, ecc.
+- Si vota **esaurendo pianeti**: voti = influenza dei pianeti esauriti. Le merci di scambio NON valgono come voti.
+- Si può astenersi. Ordine di voto: dal giocatore a sinistra dello speaker; lo speaker vota per ultimo e decide i pareggi.
+- Durante la fase agenda si può fare transazioni con chiunque (non solo vicini).
+- Alla fine della fase agenda **tutti i pianeti si ripreparano**: votare non toglie risorse al round successivo.
