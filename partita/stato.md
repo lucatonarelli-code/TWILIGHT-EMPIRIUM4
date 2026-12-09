@@ -99,3 +99,8 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Troio gioca Impero: **segna Dominare il mercato (1 PV)**, pesca segreto MINACCIARE I NEMICI.
 - Sol produce su Corneeq/Resculon: 2 fanterie, incrociatore, cacciatorpediniere.
 - Jol-Nar gioca Diplomazia sul proprio sistema di casa (Nar/Jol).
+- Troio usa secondaria Diplomazia: Abyz e Fria ripreparati (strategia 0).
+- **Xxcha con Accordi di pace prende LOR** (sistema Arnor/Lor: Arnor ancora libero). → Arinam/Meer è adiacente ad Arnor/Lor (via hyperlane): i 2 SDP II Xxcha possono sparare in Arnor/Lor.
+- Sol usa Diplomazia secondaria (riprepara Mecatol e Jord). Xxcha gioca Guerra.
+- Ancora da giocare: Autorità (Sol).
+- Piano rivisto: portante B → asteroidi (Minacciare i nemici); incrociatore → X; corazzata con 1 fanteria → Arnor/Lor (sustain contro SDP Xxcha); poi ammiraglia a casa.

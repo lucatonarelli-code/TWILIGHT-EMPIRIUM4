@@ -98,3 +98,9 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - **Transazioni**: durante il TUO turno puoi fare 1 transazione con ciascun vicino (o qualunque giocatore durante la fase agenda).
   Si possono scambiare merci, merci di scambio, note promissorie, carte azione (non pianeti, unità o tecnologie).
   Gli accordi verbali NON sono vincolanti.
+
+## Cannone spaziale (SDP)
+- SDP base: spara solo nel proprio sistema. **SDP II** ("cannone spaziale profondo"): spara anche nei sistemi ADIACENTI.
+- Spara alle navi entrate nel sistema attivo, prima del combattimento spaziale (Cannone spaziale offensivo).
+- Antimass Deflectors: −1 ai tiri di cannone spaziale contro le tue navi.
+- Le hyperlane rendono adiacenti i sistemi che collegano.
