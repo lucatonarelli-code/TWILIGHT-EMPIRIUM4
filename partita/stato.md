@@ -64,7 +64,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Pianeti ancora pronti: Quinarra (3/1), Fria (2/0) → 5 risorse per la produzione.
 
 ## Tecnologie
-- Troio (Sardakk): Antimass Deflectors
+- Troio (Sardakk): Antimass Deflectors, Gravity Drive, Sarween Tools
 - Xxcha: Campo di Annullamento, Sarween Tools (+ iniziali)
 - R1: Sol secondaria Guerra: produce a Jord 1 portante + 5 fanterie. Usa 2 volte "Sbarco orbitale" (+2 fanterie su Centauri, +2 su Resculon).
 - R1: **Xxcha passa.**
@@ -104,3 +104,4 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Sol usa Diplomazia secondaria (riprepara Mecatol e Jord). Xxcha gioca Guerra.
 - Ancora da giocare: Autorità (Sol).
 - Piano rivisto: portante B → asteroidi (Minacciare i nemici); incrociatore → X; corazzata con 1 fanteria → Arnor/Lor (sustain contro SDP Xxcha); poi ammiraglia a casa.
+- Troio: Tecnologia R2 = Gravity Drive + Sarween Tools. Piano: incrociatore → asteroidi (Minacciare i nemici), ammiraglia a casa (7).
