@@ -110,6 +110,8 @@ Non puoi passare finché non hai usato le tue carte strategia.
 - **Leggi**: effetto permanente. **Direttive**: effetto una tantum.
 - Risultati: "A favore / Contro", oppure eleggere un giocatore, un pianeta, ecc.
 - Si vota **esaurendo pianeti**: voti = influenza dei pianeti esauriti. Le merci di scambio NON valgono come voti.
+- Nella fase status (prima dell'agenda) **tutti i pianeti si ripreparano**: si arriva all'agenda con tutti i pianeti pronti,
+  anche quelli usati nella fase di azione. I pianeti esauriti per la 1ª delibera NON si possono riusare per la 2ª.
 - Si può astenersi. Ordine di voto: dal giocatore a sinistra dello speaker; lo speaker vota per ultimo e decide i pareggi.
 - Durante la fase agenda si può fare transazioni con chiunque (non solo vicini).
 - Alla fine della fase agenda **tutti i pianeti si ripreparano**: votare non toglie risorse al round successivo.
