@@ -92,7 +92,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 ## Punti vittoria
 | Giocatore | PV |
 |---|---|
-| Sol | 1 (Mecatol) |
+| Sol | 3 (Mecatol, Dominare il mercato, Occupare la capitale) |
 | Xxcha | 0 |
 | Jol-Nar | 0 |
 | Troio | 1 (Dominare il mercato) |
@@ -105,3 +105,11 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Ancora da giocare: Autorità (Sol).
 - Piano rivisto: portante B → asteroidi (Minacciare i nemici); incrociatore → X; corazzata con 1 fanteria → Arnor/Lor (sustain contro SDP Xxcha); poi ammiraglia a casa.
 - Troio: Tecnologia R2 = Gravity Drive + Sarween Tools. Piano: incrociatore → asteroidi (Minacciare i nemici), ammiraglia a casa (7).
+- Sol gioca Autorità (+2 tattica, +3 strategia). Secondarie: Jol-Nar +1 tattica +1 flotta (6 merci di scambio);
+  **Troio +1 tattica +1 flotta +1 strategia** (3 merci di scambio + Torkan + Vefut II + Quinarra); Xxcha +2 tattica +1 strategia.
+- Troio passa. Xxcha produce a casa (1 cacciatorpediniere, 2 fanterie) e passa. Sol produce a Jord (1 cacciatorpediniere, 2 fanterie).
+- **Sol prende TAR'MANN** (adiacente a Mecatol, 2 fanterie) e usa Sbarco orbitale su Mecatol (+2 fanterie). Sol passa.
+
+### Fase status R2
+- Sol segna DOMINARE IL MERCATO (pubblico) + OCCUPARE LA CAPITALE DELL'IMPERO (segreto) → **Sol 3 PV**.
+- Jol-Nar non segna nulla.
