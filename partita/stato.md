@@ -113,3 +113,5 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 ### Fase status R2
 - Sol segna DOMINARE IL MERCATO (pubblico) + OCCUPARE LA CAPITALE DELL'IMPERO (segreto) → **Sol 3 PV**.
 - Jol-Nar non segna nulla.
+- Troio ridistribuisce i gettoni: **2 tattica / 3 flotta / 2 strategia**.
+  Piano R3: prendere GUERRA se libera (riprendere 1 gettone = 3ª azione tattica); secondarie Tecnologia (priorità: Exotrireme II o Carrier II) e Costruzione (molo avanzato).
