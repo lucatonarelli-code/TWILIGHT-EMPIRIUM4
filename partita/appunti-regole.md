@@ -10,6 +10,8 @@
 - Altri modi per guadagnarne: Autorità (primaria +3; primaria/secondaria 1 gettone ogni 3 influenza), Guerra (primaria: riprendi 1 gettone dal tabellone).
 
 ## Pianeti
+- Un pianeta resta tuo anche **senza unità** (segnalino di controllo): lo perdi solo se un altro ci sbarca fanteria
+  o lo prende con un'abilità (es. Xxcha – Accordi di pace, che prende proprio i pianeti SENZA unità).
 - Un pianeta conquistato arriva **esaurito**: le sue risorse/influenza si possono usare solo dal round successivo
   (o se qualcosa lo riprepara, es. secondaria di Diplomazia).
 
