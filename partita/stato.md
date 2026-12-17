@@ -93,9 +93,9 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 | Giocatore | PV |
 |---|---|
 | Sol | 3 (Mecatol, Dominare il mercato, Occupare la capitale) |
-| Xxcha | 0 |
+| Xxcha | 1 (Dominare il mercato) |
 | Jol-Nar | 0 |
-| Troio | 1 (Dominare il mercato) |
+| Troio | 2 (Dominare il mercato, Minacciare i nemici) |
 - Troio gioca Impero: **segna Dominare il mercato (1 PV)**, pesca segreto MINACCIARE I NEMICI.
 - Sol produce su Corneeq/Resculon: 2 fanterie, incrociatore, cacciatorpediniere.
 - Jol-Nar gioca Diplomazia sul proprio sistema di casa (Nar/Jol).
@@ -115,3 +115,12 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Jol-Nar non segna nulla.
 - Troio ridistribuisce i gettoni: **2 tattica / 3 flotta / 2 strategia**.
   Piano R3: prendere GUERRA se libera (riprendere 1 gettone = 3ª azione tattica); secondarie Tecnologia (priorità: Exotrireme II o Carrier II) e Costruzione (molo avanzato).
+- Fase status R2: **Troio segna MINACCIARE I NEMICI (2 PV)**; Xxcha segna DOMINARE IL MERCATO (1 PV).
+  Nuovo obiettivo pubblico: **ERIGERE UN MONUMENTO** (spendere 8 risorse).
+  Troio pesca carta azione **NEGOZIATO**.
+  Gettoni R3: Troio 2/3/2, Xxcha 3/2/3, Jol-Nar 3/3/3, Sol 4/3/2.
+- Agenda R2: TEAM DI RICERCA CIBERNETICA → Gral (Sol, pareggio deciso dallo speaker); MINISTRO DELLA GUERRA → **Sol** eletto
+  (voti: Sol 17 + Jol-Nar 7, Xxcha 15, Troio 6).
+
+## ROUND 3
+- Strategia: Sol IMPERO, Jol-Nar TECNOLOGIA, (tocca a Troio)
