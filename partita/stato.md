@@ -123,4 +123,11 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
   (voti: Sol 17 + Jol-Nar 7, Xxcha 15, Troio 6).
 
 ## ROUND 3
-- Strategia: Sol IMPERO, Jol-Nar TECNOLOGIA, (tocca a Troio)
+- Strategia R3: Sol IMPERO + DIPLOMAZIA; Jol-Nar TECNOLOGIA + COSTRUZIONE; **Troio AUTORITÀ + GUERRA**; Xxcha COMMERCIO + POLITICA.
+  Ordine di iniziativa: Troio (1), Sol (2), Xxcha (3), Jol-Nar (4). Ammiraglia di Troio costruita a casa nel R2.
+- Coordinate (q,r), Mecatol (0,0): Sardakk (-3,3), Vefut (-2,3), vuoto46 (-2,2), Abyz/Fria (-3,2), Tequ'ran/Torkan (-1,2),
+  asteroidi (-1,3), Lodor (0,2), Jol-Nar (0,3), vuoto50 (0,1), Arnor/Lor (-1,1), Tar'Mann (1,-1), Saudor (0,-1).
+  → Tar'Mann è a 4 salti da casa: irraggiungibile nel R3. Lodor è a 3 salti.
+- Piano R3: (1) Lodor con ammiraglia (Gravity Drive + Velocità di accerchiamento) + portante B + nave degli asteroidi
+  → Svelare l'ammiraglia; (2) Autorità primaria; (3) Guerra: riprendere il gettone da Lodor; (4) Arnor con corazzata + 1 fanteria;
+  ammiraglia → vuoto50 → Intimidire il Consiglio in fase status.
