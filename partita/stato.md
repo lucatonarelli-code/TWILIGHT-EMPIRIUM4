@@ -95,7 +95,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 | Sol | 3 (Mecatol, Dominare il mercato, Occupare la capitale) |
 | Xxcha | 1 (Dominare il mercato) |
 | Jol-Nar | 0 |
-| Troio | 2 (Dominare il mercato, Minacciare i nemici) |
+| Troio | 3 (Dominare il mercato, Minacciare i nemici, Svelare l'ammiraglia) |
 - Troio gioca Impero: **segna Dominare il mercato (1 PV)**, pesca segreto MINACCIARE I NEMICI.
 - Sol produce su Corneeq/Resculon: 2 fanterie, incrociatore, cacciatorpediniere.
 - Jol-Nar gioca Diplomazia sul proprio sistema di casa (Nar/Jol).
@@ -131,3 +131,8 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
 - Piano R3: (1) Lodor con ammiraglia (Gravity Drive + Velocità di accerchiamento) + portante B + nave degli asteroidi
   → Svelare l'ammiraglia; (2) Autorità primaria; (3) Guerra: riprendere il gettone da Lodor; (4) Arnor con corazzata + 1 fanteria;
   ammiraglia → vuoto50 → Intimidire il Consiglio in fase status.
+- R3 az.1 Troio: Lodor con ammiraglia (da casa, 2 caccia + 1 fanteria da Quinarra) + **corazzata** (era negli asteroidi), Velocità di accerchiamento.
+  Jol-Nar gioca Incentivo al morale, colpisce 1 volta → corazzata danneggiata (sostenere danni). Distrutti portante + caccia Jol-Nar.
+  **Troio segna SVELARE L'AMMIRAGLIA (3 PV)** e prende LODOR (1 fanteria). Gettone tattica su Lodor.
+- Sol attiva SAUDOR → **Xxcha usa CAMPO DI ANNULLAMENTO** e termina il turno di Sol (Campo ora ESAURITO fino alla fase status).
+- Xxcha gioca Commercio: +3 merci di scambio; sceglie Jol-Nar e Troio (ricaricano le merci gratis → Troio 3 merci).
