@@ -136,3 +136,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
   **Troio segna SVELARE L'AMMIRAGLIA (3 PV)** e prende LODOR (1 fanteria). Gettone tattica su Lodor.
 - Sol attiva SAUDOR → **Xxcha usa CAMPO DI ANNULLAMENTO** e termina il turno di Sol (Campo ora ESAURITO fino alla fase status).
 - Xxcha gioca Commercio: +3 merci di scambio; sceglie Jol-Nar e Troio (ricaricano le merci gratis → Troio 3 merci).
+- Piano R3 (resto), in ordine: scambio merci con Xxcha (+ accordo: Troio prende solo Arnor, Xxcha non spara) → Autorità
+  (Torkan + 3 merci di scambio = +2, totale +5, tutto in tattica) → Guerra (gettone da Lodor) → Arnor/Lor con ammiraglia + 2 caccia
+  (fanteria presa a Tequ'ran) → vuoto sotto Mecatol con portante B → produzione a casa. Corazzata resta a Lodor.
+  Secondarie: Tecnologia (Exotrireme II), Costruzione (opzionale, SDP su Vefut II). Fase status: Intimidire il Consiglio.
