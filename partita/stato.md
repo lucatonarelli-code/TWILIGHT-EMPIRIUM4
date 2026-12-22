@@ -144,3 +144,4 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
   portante + caccia Xxcha, sbarca 4 fanterie e prende Saudor. → Sol ha navi a Saudor e Tar'Mann: **Intimidire il Consiglio pronto**.
   Con Impero (+1 Mecatol) Sol può arrivare a 5 PV a fine R3.
 - Xxcha gioca Politica: **Jol-Nar diventa speaker**; Xxcha mette 2 delibere in cima al mazzo. Jol-Nar usa la secondaria.
+- Mecatol: 5 fanterie Sol → niente attacco nel R3. Troio fa lo scambio merci con Xxcha e gioca Autorità → gettoni **5/4/2**.
