@@ -140,3 +140,7 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
   (Torkan + 3 merci di scambio = +2, totale +5, tutto in tattica) → Guerra (gettone da Lodor) → Arnor/Lor con ammiraglia + 2 caccia
   (fanteria presa a Tequ'ran) → vuoto sotto Mecatol con portante B → produzione a casa. Corazzata resta a Lodor.
   Secondarie: Tecnologia (Exotrireme II), Costruzione (opzionale, SDP su Vefut II). Fase status: Intimidire il Consiglio.
+- **Sol attacca SAUDOR (Xxcha)**: gli SDP Xxcha fanno 2 colpi (assorbiti, Sol gioca Riparazioni d'emergenza), Sol distrugge
+  portante + caccia Xxcha, sbarca 4 fanterie e prende Saudor. → Sol ha navi a Saudor e Tar'Mann: **Intimidire il Consiglio pronto**.
+  Con Impero (+1 Mecatol) Sol può arrivare a 5 PV a fine R3.
+- Xxcha gioca Politica: **Jol-Nar diventa speaker**; Xxcha mette 2 delibere in cima al mazzo. Jol-Nar usa la secondaria.
