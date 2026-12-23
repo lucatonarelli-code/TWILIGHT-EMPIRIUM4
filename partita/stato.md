@@ -145,3 +145,6 @@ Sistemi adiacenti a Mecatol occupabili: Arnor/Lor, vuoto a destra-basso di Mecat
   Con Impero (+1 Mecatol) Sol può arrivare a 5 PV a fine R3.
 - Xxcha gioca Politica: **Jol-Nar diventa speaker**; Xxcha mette 2 delibere in cima al mazzo. Jol-Nar usa la secondaria.
 - Mecatol: 5 fanterie Sol → niente attacco nel R3. Troio fa lo scambio merci con Xxcha e gioca Autorità → gettoni **5/4/2**.
+- Troio rifiuta la secondaria di Politica. Jol-Nar fa una transazione con Sol (+1 merce di scambio), gioca SOMMOSSA su Starpoint
+  (annullata da SABOTAGGIO di Xxcha) e **DIFESE NEUTRALIZZATE su Quinarra: distrutto l'SDP di Troio**.
+- Idea Troio: prendere Arnor e costruirci un molo (secondaria Costruzione di Jol-Nar, se non ancora giocata).
